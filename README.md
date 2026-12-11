@@ -4,6 +4,7 @@ GrowthGrid is a small habit tracker built as a single self-contained HTML file. 
 
 Everything is stored in the browser's local storage, so your data stays on whichever device you use it from and nothing is sent anywhere. There are no external libraries or network requests involved, so the file works the same whether you open it locally or host it through GitHub Pages.
 
+
 Click this link to view the project:
 
 https://its-nihad.github.io/habit-tracker/
